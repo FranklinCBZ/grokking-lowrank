@@ -1,0 +1,19 @@
+experiment: exp1_sweep_wd
+out_root: results
+seeds: [0, 1, 2]
+
+base:
+  p: 97
+  op: add
+  frac: 0.3
+  split_seed: 42
+  d_model: 128
+  n_layers: 2
+  n_heads: 4
+  d_mlp: 512
+  lr: 1.0e-3
+  steps: 30000
+  log_every: 100
+
+grid:
+  wd: [0.0, 0.01, 0.1, 0.3, 1.0, 3.0]

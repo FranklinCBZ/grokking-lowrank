@@ -1,0 +1,40 @@
+experiment: exp4_lowrank
+out_root: results
+seeds: [0, 1, 2]
+
+base:
+  p: 97
+  op: add
+  frac: 0.3
+  wd: 1.0
+  split_seed: 42
+  d_model: 128
+  n_layers: 2
+  n_heads: 4
+  d_mlp: 512
+  lr: 1.0e-3
+  steps: 30000
+  log_every: 100
+
+variants:
+  # Main: Hard low-rank on token embeddings
+  - { name: embed_full, embed_rank: null }
+  - { name: embed_r32,  embed_rank: 32 }
+  - { name: embed_r16,  embed_rank: 16 }
+  - { name: embed_r8,   embed_rank: 8 }
+  - { name: embed_r4,   embed_rank: 4 }
+
+  # Ablation A: Hard low-rank on MLP layers only
+  - { name: mlp_r32, mlp_rank: 32 }
+  - { name: mlp_r16, mlp_rank: 16 }
+  - { name: mlp_r8,  mlp_rank: 8 }
+  - { name: mlp_r4,  mlp_rank: 4 }
+
+  # Ablation B: Soft low-rank via nuclear norm on embeddings
+  - { name: nuc_1e-4, nuc_lambda: 1.0e-4, nuc_target: embed }
+  - { name: nuc_1e-3, nuc_lambda: 1.0e-3, nuc_target: embed }
+  - { name: nuc_1e-2, nuc_lambda: 1.0e-2, nuc_target: embed }
+
+  # Control: Smaller full-rank models (rules out pure parameter-count reduction)
+  - { name: ctrl_d96, d_model: 96, d_mlp: 384 }
+  - { name: ctrl_d64, d_model: 64, d_mlp: 256 }

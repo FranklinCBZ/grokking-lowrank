@@ -1,0 +1,19 @@
+experiment: exp2_sweep_frac
+out_root: results
+seeds: [0, 1, 2]
+
+base:
+  p: 97
+  op: add
+  wd: 1.0
+  split_seed: 42
+  d_model: 128
+  n_layers: 2
+  n_heads: 4
+  d_mlp: 512
+  lr: 1.0e-3
+  steps: 30000
+  log_every: 100
+
+grid:
+  frac: [0.2, 0.3, 0.4, 0.5, 0.7]
