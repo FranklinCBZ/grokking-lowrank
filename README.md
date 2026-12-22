@@ -100,5 +100,11 @@ python scripts/plot_acc_curves.py
 ---
 
 ## References
-* Power, A., Burda, Y., Edwards, H., Babuschkin, I., & Misra, V. (2022). *Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets*. arXiv:2201.02177.
-* Nanda, N., Chan, L., Lieberum, T., Smith, J., & Steinhardt, J. (2023). *Progress Measures for Grokking via Mechanistic Interpretability*. ICLR 2023.
+
+* Kumar, T., Bordelon, B., Gershman, S. J., & Pehlevan, C. (2024). *Grokking as the transition from lazy to rich training dynamics*. In *International Conference on Learning Representations (ICLR 2024)*.
+* Lee, J., Kang, B. G., Kim, K., & Lee, K. M. (2024). *Grokfast: Accelerated grokking by amplifying slow gradients*. arXiv preprint arXiv:2405.20233.
+* Liu, Z., Michaud, E. J., & Tegmark, M. (2023). *Omnigrok: Grokking beyond algorithmic data*. In *International Conference on Learning Representations (ICLR 2023)*.
+* Nanda, N., Chan, L., Lieberum, T., Smith, J., & Steinhardt, J. (2023). *Progress measures for grokking via mechanistic interpretability*. In *International Conference on Learning Representations (ICLR 2023)*.
+* Power, A., Burda, Y., Edwards, H., Babuschkin, I., & Misra, V. (2022). *Grokking: Generalization beyond overfitting on small algorithmic datasets*. arXiv preprint arXiv:2201.02177.
+* Varma, V., Shah, R., Kenton, Z., Kramár, J., & Kumar, R. (2023). *Explaining grokking through circuit efficiency*. arXiv preprint arXiv:2309.02390.
+
