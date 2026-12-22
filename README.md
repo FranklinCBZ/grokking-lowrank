@@ -5,12 +5,12 @@
 
 ## Overview
 
-This project investigates what governs the delay between memorization (\(t_{\text{mem}}\)) and generalization (\(t_{\text{grok}}\)) in small Transformers trained on modular arithmetic (\(a \circ b \bmod 97\)), and tests whether imposing **low-rank structure** accelerates grokking.
+This project investigates what governs the delay between memorization ($t_{\text{mem}}$) and generalization ($t_{\text{grok}}$) in small Transformers trained on modular arithmetic ($a \circ b \bmod 97$), and tests whether imposing **low-rank structure** accelerates grokking.
 
 Specifically, we:
 1. **Reproduce classic grokking** on a 2-layer decoder-only Transformer (Nanda et al. setup, no LayerNorm, ~420k parameters) trained in FP32 with AdamW.
 2. **Run controlled sweeps** across weight decay, training data fraction, and 6 modular arithmetic operations (3 model seeds per condition, strict train/val/test split).
-3. **Evaluate low-rank extensions** comparing hard \(W = UV\) factorization (on embeddings vs. MLP layers) against soft nuclear-norm regularization (\(\lambda \Vert W \Vert_*\)) and parameter-matched smaller full-rank controls.
+3. **Evaluate low-rank extensions** comparing hard $W = UV$ factorization (on embeddings vs. MLP layers) against soft nuclear-norm regularization ($\lambda \|W\|_*$) and parameter-matched smaller full-rank controls.
 4. **Analyze internal mechanisms** via weight norm dynamics, embedding effective rank, Discrete Fourier Transform (DFT) power spectra, and 2D PCA projections.
 
 ---
