@@ -2,7 +2,6 @@
 **A Controlled Study on Modular Arithmetic**
 
 *Deep Learning Project 3 · Fall 2026*  
-*Author(s): [Your Name(s)]*
 
 ## Overview
 
